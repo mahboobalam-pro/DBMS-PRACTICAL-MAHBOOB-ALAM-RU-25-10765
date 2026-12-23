@@ -9,7 +9,7 @@ This repository contains five unit-wise practicals. MySQL scripts target **MySQL
 ## Repository structure
 
 ```text
-DBMS_Practical_Aditya_Mohan_RU-25-10087/
+DBMS_Practical_Mahboob_Alam_Ru-25-10765/
 ├── README.md
 ├── .gitignore
 ├── Unit-1_Introduction_to_DBMS/
