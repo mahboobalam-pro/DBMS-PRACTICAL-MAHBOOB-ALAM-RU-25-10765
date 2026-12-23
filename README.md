@@ -1,7 +1,7 @@
 # DBMS Practical Assignment
 
-**Student Name:** Aditya Mohan  
-**ERP:** RU-25-10087  
+**Student Name:** Mahboob Alam  
+**ERP:** RU-25-10765  
 **Submission:** One practical from each of the five DBMS units
 
 This repository contains five unit-wise practicals. MySQL scripts target **MySQL 8.0.16+**; the MongoDB script targets **mongosh with MongoDB 6.0+**. Each unit has its own instructions, scripts, and (where required) ER diagram files.
