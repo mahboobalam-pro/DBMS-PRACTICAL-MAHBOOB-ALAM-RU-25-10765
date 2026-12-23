@@ -77,7 +77,7 @@ For each unit, open that unit's `screenshots/README.md`. Capture the actual exec
 
 ## GitHub submission
 
-1. Create a new **public** GitHub repository named `DBMS-Practical-Aditya-Mohan-RU-25-10087` (or another name accepted by your instructor).
+1. Create a new **public** GitHub repository named `DBMS-Practical-Mahboob-Alam-RU-25-10765` (or another name accepted by your instructor).
 2. Open Terminal in this project folder and run:
 
 ```bash
@@ -85,7 +85,7 @@ git init
 git add .
 git commit -m "Add DBMS practical assignment unit-wise"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/DBMS-Practical-Aditya-Mohan-RU-25-10087.git
+git remote add origin https://github.com/YOUR-USERNAME/DBMS-Practical-Mahboob-Alam-RU-25-10765.git
 git push -u origin main
 ```
 
